@@ -14,10 +14,10 @@ void bsp_beep_init(void)
 
 void bsp_beep_on(void)
 {
-    GPIO5->DR |= (1 << 1);
+    GPIO5->DR &= ~(1 << 1);
 }
 
 void bsp_beep_off(void)
 {
-    GPIO5->DR &= ~(1 << 1);
+    GPIO5->DR |= (1 << 1);
 }

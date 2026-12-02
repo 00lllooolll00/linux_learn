@@ -1,0 +1,13 @@
+build:
+    @bear -o build/compile_commands.json -- make -j{{num_cpus()}}
+
+rebuild:
+    @make clean
+    @mkdir -p build
+    @bear -o build/compile_commands.json -- make -j{{num_cpus()}}
+
+clean:
+    @make clean
+
+flash:build
+    @./imxdownload build/main.bin /dev/sda    

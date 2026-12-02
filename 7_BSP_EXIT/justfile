@@ -1,0 +1,12 @@
+build:
+    @bear -- make -j{{num_cpus()}}
+    
+rebuild:
+    @make clean
+    @bear -- make -j{{num_cpus()}}
+
+clean:
+    @make clean
+
+flash:
+    @./imxdownload build/main.bin /dev/sda    

@@ -2,3 +2,4 @@ Ref
 **/build
 **/.cache
 **/.helix
+**/compile_commands.json

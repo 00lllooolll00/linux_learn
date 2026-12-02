@@ -1,0 +1,90 @@
+[
+  {
+    "file": "src/startup.s",
+    "arguments": [
+      "/usr/bin/arm-linux-gnueabihf-gcc",
+      "-g",
+      "-c",
+      "-Iinclude/bsp",
+      "-Iinclude/imx6ul_drivers",
+      "-Iinclude",
+      "src/startup.s",
+      "-o",
+      "build/startup.o"
+    ],
+    "directory": "/home/n1netynine99/WorkSpace/Linux/Learn/3_BSP_Led",
+    "output": "build/startup.o"
+  },
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/arm-linux-gnueabihf-gcc",
+      "-c",
+      "-g",
+      "-Wall",
+      "-mcpu=cortex-a7",
+      "-Iinclude/bsp",
+      "-Iinclude/imx6ul_drivers",
+      "-Iinclude",
+      "src/main.c",
+      "-o",
+      "build/main.o"
+    ],
+    "directory": "/home/n1netynine99/WorkSpace/Linux/Learn/3_BSP_Led",
+    "output": "build/main.o"
+  },
+  {
+    "file": "src/bsp/clk.c",
+    "arguments": [
+      "/usr/bin/arm-linux-gnueabihf-gcc",
+      "-c",
+      "-g",
+      "-Wall",
+      "-mcpu=cortex-a7",
+      "-Iinclude/bsp",
+      "-Iinclude/imx6ul_drivers",
+      "-Iinclude",
+      "src/bsp/clk.c",
+      "-o",
+      "build/clk.o"
+    ],
+    "directory": "/home/n1netynine99/WorkSpace/Linux/Learn/3_BSP_Led",
+    "output": "build/clk.o"
+  },
+  {
+    "file": "src/bsp/delay.c",
+    "arguments": [
+      "/usr/bin/arm-linux-gnueabihf-gcc",
+      "-c",
+      "-g",
+      "-Wall",
+      "-mcpu=cortex-a7",
+      "-Iinclude/bsp",
+      "-Iinclude/imx6ul_drivers",
+      "-Iinclude",
+      "src/bsp/delay.c",
+      "-o",
+      "build/delay.o"
+    ],
+    "directory": "/home/n1netynine99/WorkSpace/Linux/Learn/3_BSP_Led",
+    "output": "build/delay.o"
+  },
+  {
+    "file": "src/bsp/led.c",
+    "arguments": [
+      "/usr/bin/arm-linux-gnueabihf-gcc",
+      "-c",
+      "-g",
+      "-Wall",
+      "-mcpu=cortex-a7",
+      "-Iinclude/bsp",
+      "-Iinclude/imx6ul_drivers",
+      "-Iinclude",
+      "src/bsp/led.c",
+      "-o",
+      "build/led.o"
+    ],
+    "directory": "/home/n1netynine99/WorkSpace/Linux/Learn/3_BSP_Led",
+    "output": "build/led.o"
+  }
+]

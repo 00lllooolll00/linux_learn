@@ -1,0 +1,3 @@
+[submodule "1_SystemPorting/NXP_UBoot"]
+	path = 1_SystemPorting/NXP_UBoot
+	url = https://github.com/nxp-imx/uboot-imx.git

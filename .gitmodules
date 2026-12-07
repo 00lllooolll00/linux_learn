@@ -3,5 +3,5 @@
 	url = https://github.com/00lllooolll00/uboot_alientek_imx6ull_emmc.git
 [submodule "1_SystemPorting/NXP_Linux"]
 	path = 1_SystemPorting/NXP_Linux
-	url = https://github.com/nxp-imx/linux-imx.git
+	url = https://github.com/00lllooolll00/linux_6_12_alientek_imx6ull_emmc.git
 	branch = lf-6.12.y

@@ -5,3 +5,6 @@
 	path = 1_SystemPorting/NXP_Linux
 	url = https://github.com/00lllooolll00/linux_6_12_alientek_imx6ull_emmc.git
 	branch = lf-6.12.y
+[submodule "1_SystemPorting/BusyBox"]
+	path = 1_SystemPorting/BusyBox
+	url = https://github.com/00lllooolll00/busybox.git

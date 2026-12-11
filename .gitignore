@@ -3,3 +3,4 @@ Ref
 **/.cache
 **/.helix
 **/compile_commands.json
+**/*.img

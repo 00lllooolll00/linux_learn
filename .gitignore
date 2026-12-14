@@ -4,3 +4,15 @@ Ref
 **/.helix
 **/compile_commands.json
 **/*.img
+**/*.cmd
+**/*.ko
+**/*.o
+**/*.symvers
+**/*.order
+**/*.mod
+**/*.cmd.*
+**/*.ko.*
+**/*.o.*
+**/*.symvers.*
+**/*.order.*
+**/*.mod.*

@@ -1,8 +1,0 @@
-CompileFlags:
-  Remove:
-    - -mabi=*
-    - -mno-thumb-interwork
-    - -fconserve-stack
-    - -fno-var-tracking-assignments
-    - -femit-struct-debug-baseonly
-    - -Werror=implicit-function-declaration

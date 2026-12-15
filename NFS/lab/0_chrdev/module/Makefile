@@ -1,9 +1,9 @@
-KDIR          ?= $(abspath ../../NXP_Linux/build)
+KDIR          ?= $(abspath ../../../../1_SystemPorting/NXP_Linux/build)
 ARCH          ?= arm
 CROSS_COMPILE ?= arm-linux-gnueabihf-
 PWD           := $(shell pwd)
-NFS_LAB       := $(abspath ../../../NFS/lab)
-GEN_CDB       := $(abspath ../../NXP_Linux/scripts/clang-tools/gen_compile_commands.py)
+KO_DIRS       := $(abspath ../../modules)
+GEN_CDB       := $(abspath ../../../../1_SystemPorting/NXP_Linux/scripts/clang-tools/gen_compile_commands.py)
 
 obj-m += chrdev.o
 
@@ -12,7 +12,7 @@ all:
 	$(GEN_CDB) -d $(KDIR) -o $(PWD)/compile_commands.json $(PWD)
 
 install: all
-	cp -f *.ko $(NFS_LAB)/
+	cp -f *.ko $(KO_DIRS)/
 
 clean:
 	$(MAKE) -C $(KDIR) M=$(PWD) ARCH=$(ARCH) CROSS_COMPILE=$(CROSS_COMPILE) clean

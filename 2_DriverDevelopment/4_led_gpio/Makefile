@@ -1,11 +1,11 @@
-KDIR          ?= $(abspath ../../../../1_SystemPorting/NXP_Linux/build)
+KDIR          ?= $(abspath ../../1_SystemPorting/NXP_Linux/build)
 ARCH          ?= arm
 CROSS_COMPILE ?= arm-linux-gnueabihf-
 PWD           := $(shell pwd)
-KO_DIRS       := $(abspath ../../modules)
-GEN_CDB       := $(abspath ../../../../1_SystemPorting/NXP_Linux/scripts/clang-tools/gen_compile_commands.py)
+KO_DIRS       := $(abspath ../../NFS/lab/modules)
+GEN_CDB       := $(abspath ../../1_SystemPorting/NXP_Linux/scripts/clang-tools/gen_compile_commands.py)
 
-obj-m += chrdev.o
+obj-m += led_gpio.o
 
 all:
 	$(MAKE) -C $(KDIR) M=$(PWD) ARCH=$(ARCH) CROSS_COMPILE=$(CROSS_COMPILE) modules

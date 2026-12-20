@@ -1,3 +1,5 @@
+#define pr_fmt(fmt) KBUILD_MODNAME ": " fmt
+
 #include <linux/init.h>
 #include <linux/module.h>
 #include <linux/kernel.h>
@@ -7,7 +9,6 @@
 #include <linux/cdev.h>
 #include <asm/mach/map.h>
 
-#define pr_fmt(fmt)            KBUILD_MODNAME ": " fmt
 #define DEV_MJAOR              201
 #define DEV_NAME               "led"
 

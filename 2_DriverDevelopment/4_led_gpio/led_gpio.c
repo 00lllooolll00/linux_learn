@@ -12,12 +12,12 @@
 #include <linux/of.h>
 #include <linux/uaccess.h>
 
-#define DEV_NAME  "led_gpio"
+#define DEV_NAME "led_gpio"
 
-#define LED_OFF   0
-#define LED_ON    1
+#define LED_OFF  0
+#define LED_ON   1
 
-#define DTS_PATH  "/gpioled"
+#define DTS_PATH "/gpioled"
 
 struct led_dev
 {
@@ -88,6 +88,7 @@ static int __init _led_init(void)
     pr_info("find %s ok\n", DTS_PATH);
 
     // 获取对应的配置属性，用完立即归还设备树节点引用
+    // 并且设置初始化逻辑电平(不是物理电平)
     led.gpiod = fwnode_gpiod_get_index(of_fwnode_handle(led.node), "led", 0, GPIOD_OUT_LOW, DEV_NAME);
     of_node_put(led.node);
     led.node = NULL;
